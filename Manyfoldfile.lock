@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "repositories": {
+    "[\"https://github.com/meleneth/manyfold-chibi-fantasy.git\",\"main\"]": {
+      "git": "https://github.com/meleneth/manyfold-chibi-fantasy.git",
+      "ref": "main",
+      "revision": "ef46a338e6077df10a410ad2d0dc66e596f60498",
+      "package": "chibi_fantasy"
+    }
+  },
+  "graph": {
+    "chibi_fantasy": {},
+    "fantasy_creatures": {
+      "chibi": "chibi_fantasy"
+    }
+  }
+}
